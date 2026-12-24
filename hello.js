@@ -1,0 +1,1 @@
+console.log("node -v v20.19.6 |" ,"npm -v 10.8.2 |",  "git version 2.47.1.windows.1")
